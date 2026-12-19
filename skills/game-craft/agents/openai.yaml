@@ -1,0 +1,4 @@
+interface:
+  display_name: "GameCraft"
+  short_description: "從玩家體驗反推遊戲機制，提案與審查時以核心樂趣為優先"
+  default_prompt: "使用 $game-craft 審查指定的玩法或系統設計，指出核心樂趣、設計風險與優先驗證項目。"
