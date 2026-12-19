@@ -3,9 +3,10 @@ name: game-craft
 description: >
   Use when proposing, planning, or reviewing game design: core gameplay and
   loops, game systems and mechanics, progression, rewards, retention features,
-  difficulty, or why a game is or is not fun
+  difficulty, or why a game is or is not fun; and when adding, changing, or
+  simplifying game rules, attributes, or formulas
   (遊戲設計、玩法提案、核心玩法、核心循環、系統規劃、養成、獎勵、留存、
-  好不好玩、設計審查).
+  好不好玩、設計審查、規則調整、規則簡化、屬性設計、公式設計).
   Not for implementing game code, maintaining specification documents, or
   checking rules by calculation.
 ---
@@ -32,6 +33,19 @@ The first goal of a design is an activity players return to by choice, even with
 
 Adapt these to the kind of game. Story, emotion, immersion, and one-time experiences are core fun in their own right. For a game meant to be played once, judge whether the single playthrough is complete and memorable, and skip the questions about replay.
 
+## Structure Before Rules
+
+When a design problem appears, suspect the structure before adding a rule. Work through these in order and stop at the first that solves it:
+
+1. **Root cause:** Name the cause, and check whether other systems show the same problem.
+2. **Remove, merge, or retune:** Delete or combine existing rules, or change a number.
+3. **Reuse a concept:** Treat the new thing as a kind of something the game already has.
+4. **Add a rule:** Only when the steps above fail. Say why they failed, and call an exception an exception.
+
+Check the solution against growth: does it still hold with ten times the content, or with mods? Several exceptions around one concept suggest the concept itself is wrong; propose redesigning it instead of patching it again.
+
+Core fun comes first. Keep a rule that gives players a decision they enjoy, even when removing it would make the structure simpler.
+
 ## Self-Review
 
 Work through these questions before replying:
@@ -43,6 +57,7 @@ Work through these questions before replying:
 - What fun remains without external rewards and requirements?
 - Can players set their own goals?
 - Does this design strengthen, dilute, or interfere with the core fun?
+- Could this be solved by removing, merging, or reusing something instead of adding a rule?
 
 A question with no reasonable answer is a design risk: report it with a proposed improvement. In the reply, include only the answers that reveal a risk or change the design.
 
